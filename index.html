@@ -13,7 +13,7 @@
     
     <style>
 :root {
-    --primary: #4941e2;
+    --primary: #36345e;
     --primary-dark: #27236e;
     --secondary: #3f121b;
     --dark: #1a1a2e;
@@ -387,27 +387,27 @@ body {
 }
 
 .timeline-item:nth-child(1) .timeline-content h4::before {
-    content: '\f19d'; /* graduation-cap */
+    content: '\f19d';
     background: linear-gradient(135deg, #667eea, #764ba2);
 }
 
 .timeline-item:nth-child(2) .timeline-content h4::before {
-    content: '\f51c'; /* laptop-code */
+    content: '\f51c';
     background: linear-gradient(135deg, #667eea, #764ba2);
 }
 
 .timeline-item:nth-child(3) .timeline-content h4::before {
-    content: '\f559'; /* diploma */
+    content: '\f559';
     background: linear-gradient(135deg, #ff6b6b, #ee5a24);
 }
 
 .timeline-item:nth-child(4) .timeline-content h4::before {
-    content: '\f518'; /* certificate */
+    content: '\f518';
     background: linear-gradient(135deg, #4ecdc4, #44a08d);
 }
 
 .timeline-item:nth-child(5) .timeline-content h4::before {
-    content: '\f02d'; /* book */
+    content: '\f02d';
     background: linear-gradient(135deg, #45b7d1, #96c93d);
 }
 
@@ -563,6 +563,74 @@ body {
     color: var(--primary);
 }
 
+/* Projects Section */
+#projects {
+    background-color: var(--dark);
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    height: 100%;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.project-header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    padding: 40px;
+    text-align: center;
+}
+
+.project-icon {
+    font-size: 3rem;
+    color: white;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.tech-tag {
+    display: inline-block;
+    padding: 5px 12px;
+    background: rgba(108, 99, 255, 0.2);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    gap: 12px;
+    color: var(--secondary);
+}
+
 /* Skills Section */
 #skills {
     background-color: var(--dark);
@@ -625,6 +693,10 @@ body {
 
 .skill-progress[data-width="80"] {
     width: 80% !important;
+}
+
+.skill-progress[data-width="75"] {
+    width: 75% !important;
 }
 
 .skill-progress[data-width="60"] {
@@ -932,6 +1004,9 @@ body {
                         <a class="nav-link" href="#objectives">Objectifs</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projets</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link" href="#skills">Compétences</a>
                     </li>
                     <li class="nav-item">
@@ -958,7 +1033,7 @@ body {
                     <p class="hero-description">Passionnée par la création d'interfaces web modernes et responsives. Je maîtrise les technologies front-end et explore le développement back-end.</p>
                     <div class="d-flex justify-content-center justify-content-lg-start gap-3 flex-wrap">
                         <a href="#contact" class="btn btn-primary btn-lg px-4">Me Contacter</a>
-                        <a href="#certifications" class="btn btn-outline-light btn-lg px-4">Mes Certifications</a>
+                        <a href="#projects" class="btn btn-outline-light btn-lg px-4">Mes Projets</a>
                     </div>
                 </div>
             </div>
@@ -1119,6 +1194,77 @@ body {
         </div>
     </section>
 
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Mes Projets</h2>
+            <p class="text-center mb-5">Découvrez mes réalisations récentes</p>
+            
+            <div class="row">
+                <!-- Projet 1: KDigit -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fas fa-laptop-code project-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>KDigit - Site Vitrine IT</h3>
+                            <p>Site web professionnel pour une entreprise camerounaise spécialisée en solutions IT et équipements réseau.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">Swiper.js</span>
+                                <span class="tech-tag">AOS</span>
+                            </div>
+                            <ul style="color: var(--gray); padding-left: 20px; margin: 15px 0;">
+                                <li>Site responsive (mobile/tablette/desktop)</li>
+                                <li>Formulaire intelligent à champs dynamiques</li>
+                                <li>Galerie interactive pour les équipements</li>
+                                <li>Animations au scroll et compteur animé</li>
+                                <li>Vidéo d'accueil et médias optimisés</li>
+                            </ul>
+                            <a href="https://kdigit.netlify.app/" class="project-link" target="_blank">
+                                Voir le projet <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projet 2: E-commerce -->
+                <div class="col-lg-6 mb-4">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fas fa-shopping-cart project-icon"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Fruits Shop - E-commerce</h3>
+                            <p>Site E-commerce PHP/MySQL complet avec panier, commandes et paiement intégré.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Bootstrap</span>
+                                <span class="tech-tag">AJAX</span>
+                            </div>
+                            <ul style="color: var(--gray); padding-left: 20px; margin: 15px 0;">
+                                <li>Espace admin (dashboard, CRUD produits, gestion commandes)</li>
+                                <li>Intégration WhatsApp & MTN Mobile Money</li>
+                                <li>Système de recommandation</li>
+                                <li>Cocktails personnalisables</li>
+                                <li>Panier et système de commande complet</li>
+                            </ul>
+                            <a href="https://fruits-shop.infinityfreeapp.com/?i=1" class="project-link" target="_blank">
+                                Voir le projet <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Skills Section -->
     <section id="skills" class="section">
         <div class="container">
@@ -1251,7 +1397,7 @@ body {
                         </div>
                         <h4>Cisco - HTML Essentials</h4>
                         <p>Certification validant mes compétences en structuration sémantique HTML5, accessibilité et bonnes pratiques de développement web.</p>
-                        <div class="pdf-preview" onclick="openPdf('certificats/HTML_Essentials_certificate_fondjoaudrey0-gmail-com_8dde7e2d-91bc-402b-90a3-c21a17a7181b.pdf')">
+                        <div class="pdf-preview" onclick="openPdf('HTML_Essentials_certificate_fondjoaudrey0-gmail-com_8dde7e2d-91bc-402b-90a3-c21a17a7181b.pdf')">
                             <i class="fas fa-file-pdf me-2"></i>
                             <a href="HTML_Essentials_certificate_fondjoaudrey0-gmail-com_8dde7e2d-91bc-402b-90a3-c21a17a7181b.pdf">Voir la certification PDF</a>
                         </div>
@@ -1265,7 +1411,7 @@ body {
                         </div>
                         <h4>Cisco - CSS Fundamentals</h4>
                         <p>Certification démontrant ma maîtrise des styles CSS, des layouts modernes et des techniques responsives.</p>
-                        <div class="pdf-preview" onclick="openPdf('certificats/CSS_Essentials_certificate_fondjoaudrey0-gmail-com_5568216f-14d3-42c8-aaec-8356b79c4533.pdf')">
+                        <div class="pdf-preview" onclick="openPdf('CSS_Essentials_certificate_fondjoaudrey0-gmail-com_5568216f-14d3-42c8-aaec-8356b79c4533.pdf')">
                             <i class="fas fa-file-pdf me-2"></i>
                             <a href="CSS_Essentials_certificate_fondjoaudrey0-gmail-com_5568216f-14d3-42c8-aaec-8356b79c4533.pdf">Voir la certification PDF</a>
                         </div>
@@ -1279,7 +1425,7 @@ body {
                         </div>
                         <h4>Cisco - JavaScript</h4>
                         <p>Certification validant mes compétences en programmation JavaScript, manipulation du DOM et interactions utilisateur.</p>
-                        <div class="pdf-preview" onclick="openPdf('certificats/JavaScript_Essentials_1_certificate_fondjoaudrey0-gmail-com_1faf5537-8355-4d5f-a3df-1f0a4b693b1e (2).pdf')">
+                        <div class="pdf-preview" onclick="openPdf('JavaScript_Essentials_1_certificate_fondjoaudrey0-gmail-com_1faf5537-8355-4d5f-a3df-1f0a4b693b1e (2).pdf')">
                             <i class="fas fa-file-pdf me-2"></i>
                             <a href="JavaScript_Essentials_1_certificate_fondjoaudrey0-gmail-com_1faf5537-8355-4d5f-a3df-1f0a4b693b1e (2).pdf"> Voir la certification PDF</a>
                         </div>
@@ -1335,6 +1481,9 @@ body {
                             </a>
                             <a href="https://www.facebook.com/AudreyFondjo.2025" class="social-icon">
                                 <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/audrey-fondjo-38087b391" class="social-icon">
+                                <i class="fab fa-linkedin-in"></i>
                             </a>
                         </div>
                     </div>
@@ -1494,6 +1643,22 @@ body {
                         </div>
                     `;
                     break;
+                    
+                case 'linkedin':
+                    title = 'Mon LinkedIn';
+                    content = `
+                        <p>Connectez-vous avec moi sur LinkedIn :</p>
+                        <div class="text-center mb-4">
+                            <i class="fab fa-linkedin" style="font-size: 3rem; color: var(--primary);"></i>
+                        </div>
+                        <p>Restons en contact professionnellement !</p>
+                        <div class="text-center mt-4">
+                            <a href="https://www.linkedin.com/in/audrey-fondjo-38087b391" class="btn btn-primary btn-lg">
+                                <i class="fab fa-linkedin me-2"></i>Visiter mon LinkedIn
+                            </a>
+                        </div>
+                    `;
+                    break;
             }
             
             modalTitle.textContent = title;
@@ -1527,9 +1692,6 @@ body {
             const subject = document.getElementById('subject').value;
             const message = document.getElementById('message').value;
             
-            // Simuler l'envoi du message (dans un cas réel, on utiliserait une API)
-            console.log('Message reçu:', { name, email, subject, message });
-            
             // Envoyer un email (méthode basique)
             sendEmail(name, email, subject, message);
             
@@ -1540,10 +1702,8 @@ body {
             document.getElementById('contactForm').reset();
         }
 
-        // Fonction pour envoyer un email (méthode basique)
+        // Fonction pour envoyer un email
         function sendEmail(name, email, subject, message) {
-            // Dans un cas réel, vous utiliseriez un service comme EmailJS, Formspree, ou votre propre backend
-            // Cette méthode utilise mailto: pour ouvrir le client email par défaut
             const mailtoLink = `mailto:fondjoaudrey0@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Nom: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
             window.location.href = mailtoLink;
         }
@@ -1639,10 +1799,9 @@ body {
             });
         });
 
-        // PDF preview function (placeholder)
-        function openPdf(certification) {
-            alert(`Ouverture du PDF de certification ${certification}`);
-            // window.open(`path/to/${certification}.pdf`, '_blank');
+        // PDF preview function
+        function openPdf(pdfPath) {
+            window.open(pdfPath, '_blank');
         }
     </script>
 </body>
